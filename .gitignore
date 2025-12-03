@@ -1,0 +1,34 @@
+# IntelliJ idea files
+.idea/
+*.iml
+out/
+build/
+
+# Compiled class files
+*.class
+
+# Logs
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
+
+# VS Code (if someone opens it there)
+.vscode/
+
+# Eclipse(if somenone opens it there)
+.project
+.classpath
+.settings/
+bin/
+
+# Archives
+*.jar
+*.war
+*.zip
+*.tar.gz
+
+# Temporary files
+*.tmp
+*.swp
